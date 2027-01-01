@@ -4,12 +4,12 @@
     "name": "MeansMGMT",
     "email": "contact@streamspend.net"
   },
-  "description": "The official StreamSpend plugin by MeansMGMT for music ad campaign checks and catalog plans.",
+  "description": "The official StreamSpend plugin by MeansMGMT for music ad campaign checks.",
   "plugins": [
     {
       "name": "streamspend",
       "source": "./",
-      "description": "Check music ad campaigns against StreamSpend benchmark ranges and plan which songs to push next."
+      "description": "Check music ad campaigns against StreamSpend benchmark ranges."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "name": "streamspend",
   "displayName": "StreamSpend",
-  "version": "1.0.0",
-  "description": "Check music ad campaigns against StreamSpend benchmark ranges from past MeansMGMT campaigns, and plan which of an artist's songs to push next, right in the chat.",
+  "version": "1.1.0",
+  "description": "Check music ad campaigns against StreamSpend benchmark ranges from past MeansMGMT campaigns, right in the chat.",
   "author": {
     "name": "MeansMGMT",
     "email": "contact@streamspend.net",
